@@ -1,4 +1,3 @@
-## Overview
 
 PatrolDAO is a blockchain-based system that incentivizes community security through tokenized patrol activities. Community members earn PATROL tokens by conducting security patrols, providing surveillance, and contributing to neighborhood safety. The system creates economic incentives for distributed community policing while maintaining transparency and accountability through blockchain technology.
 
